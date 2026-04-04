@@ -13,6 +13,8 @@ class Settings(BaseSettings):
 
     sheets_csv_url: str | None = None
 
+    local_csv_path: str | None = None
+
     initial_lives: int = 3
 
 
